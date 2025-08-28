@@ -1,0 +1,10 @@
+body{
+    color:blueviolet;
+    background: bisque;
+    margin: 0px;
+    }
+
+    header{
+         border-bottom: solid 2px blueviolet;
+         margin: 20px;
+    }
